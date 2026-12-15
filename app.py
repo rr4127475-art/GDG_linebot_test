@@ -24,6 +24,7 @@ model = genai.GenerativeModel("gemini-3.1-flash-lite")
 line_token = os.getenv('LINE_TOKEN')
 line_secret = os.getenv('LINE_SECRET')
 
+
 # 檢查是否設置了環境變數
 if not line_token or not line_secret:
     print(f"LINE_TOKEN: {line_token}")  # 調試輸出
